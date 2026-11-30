@@ -1,0 +1,25 @@
+.agents/
+.env
+results/
+__pycache__/
+.pytest_cache/
+
+.venv/
+.cache/
+.ruff_cache/
+answers/
+answers_*/
+*.tar.xz
+.idea/
+
+# Raw page text or answers
+validation/
+/*_scraper_*_body.json
+/*_scraper_*_response.json
+/*.log
+
+# Not published: data, and any other report folder
+/expected/
+/sites.json
+/reports/*
+!/reports/2026-11-30/
